@@ -3,13 +3,21 @@
 # EC2 website: from deployment to operating evidence
 **Zerah Abba · Amazon Linux 2023 · Terraform · Stockholm**
 
-An HTTPS website with scheduled operating hours, encrypted backups, tested recovery, logged administration and content-aware monitoring.
+An HTTPS website with scheduled operating hours, encrypted backups, tested recovery, logged administration and content-aware monitoring.a
 
 [**Open the live website**](https://16.192.190.65/) · [Health endpoint](https://16.192.190.65/healthz) · [Technical report](REPORT.pdf) · [Evidence index](#screenshot-evidence)
 
 **07:00–19:00 Africa/Lagos · UTC+1 · Evidence updated 15 November 2026**
 
 </div>
+
+## Watch the EC2 demo
+
+Select the workflow diagram to open the [recorded walkthrough](https://drive.google.com/file/d/19TnVrcVvieELfGYNd_eYQwcYi5Mbf8jX/view?usp=drivesdk).
+
+[![EC2 workflow diagram — watch the video demo](https://drive.google.com/thumbnail?id=1_ddcjgDUQumCbgQSJ--lVMrbXPgGlITe&sz=w1600)](https://drive.google.com/file/d/19TnVrcVvieELfGYNd_eYQwcYi5Mbf8jX/view?usp=drivesdk)
+
+I may stop the EC2 instance during its scheduled hours. If the live website is offline, you can still watch the recording above.
 
 [![Website after the scheduled morning start](docs/readme-evidence/images/15-website-after-the-scheduled-morning-start.png)](https://16.192.190.65/)
 
